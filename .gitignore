@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environments
+.conda/
+env/
+venv/
+.venv/
+
+# Data, weights, logs (never committed)
+data/
+runs/
+logs/
+checkpoints/
+models/
+*.pt
+*.ckpt
+*.pth
+*.safetensors
+*.parquet
+*.h5
+*.npz
+*.pkl
+
+# Manuscript build artefacts kept out of the code repository
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+main.pdf
+SI.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

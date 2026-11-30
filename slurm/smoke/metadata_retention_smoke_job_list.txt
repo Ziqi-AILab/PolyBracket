@@ -1,0 +1,5 @@
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_adaptation_full.sbatch
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_chemprop_baseline.sbatch
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_transpolymer_external.sbatch
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_periogt_external.sbatch
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_grin_external.sbatch

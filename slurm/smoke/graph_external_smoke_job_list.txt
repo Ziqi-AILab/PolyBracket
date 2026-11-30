@@ -1,0 +1,2 @@
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_periogt_external.sbatch
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_grin_external.sbatch

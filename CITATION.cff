@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript below."
+title: "PolyBracket: separating repeat-unit syntax from constitutional isomerism in polymer SMILES representations"
+abstract: >-
+  Code release for periodic-equivalence contrastive pretraining (PECP), which supervises
+  bracket-shift invariance and constitutional-isomer discrimination jointly for polymer
+  language models.
+type: software
+authors:
+  - family-names: Wang
+    given-names: Ziqi
+  - family-names: Xue
+    given-names: Xuan
+license: MIT
+repository-code: "https://github.com/Ziqi-AILab/PolyBracket"
+keywords:
+  - polymer informatics
+  - SMILES
+  - constitutional isomerism
+  - contrastive pretraining
+  - representation learning
+preferred-citation:
+  type: article
+  title: "Separating repeat-unit syntax from constitutional isomerism in polymer SMILES representations"
+  authors:
+    - family-names: Wang
+      given-names: Ziqi
+    - family-names: Xue
+      given-names: Xuan
+  journal: Chemical Communications
+  year: 2026

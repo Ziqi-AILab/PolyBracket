@@ -1,0 +1,4 @@
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_adaptation_lora.sbatch	Submitted batch job 132338	16gpus	2026-09-07T05:07:13+0800
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_adaptation_full.sbatch	Submitted batch job 132339	16gpus	2026-09-07T05:07:19+0800
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_chemprop_baseline.sbatch	Submitted batch job 132340	16gpus	2026-09-07T05:07:25+0800
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/a800_transpolymer_external.sbatch	Submitted batch job 132341	16gpus	2026-09-07T05:07:31+0800

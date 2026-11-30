@@ -1,0 +1,2 @@
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/continued_pretraining_A0.sbatch
+/gpfs/work/che/ziqiwang21/Chem/paper_104/slurm/smoke/continued_pretraining_A_eqs.sbatch

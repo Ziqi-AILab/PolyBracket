@@ -1,0 +1,30 @@
+version: 1
+font: Nimbus Sans
+width_in: 6.5
+label_size_pt: 8.5
+panel_size_pt: 10
+png_dpi: 600
+ink: '#26343E'
+muted: '#596772'
+light: '#DCE2E6'
+methods:
+  C: {color: '#7C8793', marker: o, line: '-', fill: none, label: C}
+  B0: {color: '#B59A62', marker: s, line: '--', fill: none, label: B0}
+  A0: {color: '#527CA5', marker: '^', line: '-', fill: full, label: A0}
+  A_att: {color: '#57999F', marker: v, line: '-.', fill: full, label: A-att}
+  A_gcl: {color: '#8A86AA', marker: D, line: '--', fill: full, label: A-gcl}
+  A_eqs: {color: '#168A86', marker: o, line: '-', fill: full, label: A-eqs}
+  B_eqs: {color: '#A6816B', marker: P, line: ':', fill: none, label: B-eqs}
+  chemprop: {color: '#39434C', marker: X, line: '-', fill: full, label: Chemprop}
+  transpolymer: {color: '#39434C', marker: '<', line: '-', fill: none, label: TransPolymer}
+  periogt: {color: '#39434C', marker: '>', line: '-', fill: full, label: PerioGT}
+  grin: {color: '#39434C', marker: h, line: '-', fill: none, label: GRIN}
+responses:
+  periodic_cut_prediction_sd: '#168A86'
+  traversal_prediction_sd: '#BE6656'
+  reference_rmse: '#596772'
+chemistry:
+  bond: '#26343E'
+  attachment: '#B59A62'
+  equivalent: '#168A86'
+  distinct: '#BE6656'

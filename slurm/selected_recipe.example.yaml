@@ -1,0 +1,6 @@
+# Fill these values only after the two development seeds have been analysed.
+selected_recipe:
+  warm_learning_rate: 0.00003
+  scratch_learning_rate: 0.0001
+  boundary_fraction: 0.65
+  interior_fraction: 0.25
